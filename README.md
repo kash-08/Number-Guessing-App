@@ -14,3 +14,11 @@ Simple & Intuitive UI: Easy to navigate.
 Radio Button Selection: Only one digit-length option can be selected at a time.
 Text Animation
 Image Animation
+
+Here is a Demo for the App:
+
+
+
+https://github.com/user-attachments/assets/2cb7c725-cdd6-4695-b20d-7cd3f836c046
+
+
